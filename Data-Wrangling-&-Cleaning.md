@@ -1,6 +1,3 @@
-Data Wrangling & Cleaning
-================
-
 ## About
 
 I stumbled across the [Open-Source Psychometrics
